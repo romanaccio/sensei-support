@@ -103,7 +103,10 @@ main { padding-bottom: 48px; }
 .patches h3 { margin: 0 0 8px; font-size: 15px; }
 .patches ul { margin: 0; padding: 0; list-style: none; }
 .patches li { display: flex; gap: 12px; margin: 8px 0; font-size: 15px; line-height: 1.5; color: var(--text-secondary); }
-.patches strong { flex: none; min-width: 48px; color: var(--accent); font-weight: 600; }
+.patches .patch { flex: none; width: 56px; }
+.patches strong { color: var(--accent); font-weight: 600; }
+.news time { color: var(--text-secondary); font-size: 14px; margin-left: 4px; }
+.patches time { display: block; font-size: 13px; margin-left: 0; }
 
 footer { color: var(--text-secondary); font-size: 14px; padding: 24px 0 40px; text-align: center; }
 
