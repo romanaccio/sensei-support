@@ -50,10 +50,12 @@
 <script>
   // whats-new.json is the app's Sensei/whats_new.json as released (copied at each release tag): one card per minor version.
   // patches.json is this site's own: one line per patch (1.13.9), shown in the card of its minor version (1.13).
+  // dates.json is this site's own too: the day each version was live on both stores; a version without a date shows none.
   (function () {
     var list = document.getElementById("news");
     var entries = null;
     var patches = [];
+    var dates = {};
     var PATCHES_TITLE = { fr: "Améliorations depuis", en: "Improvements since", es: "Mejoras desde entonces" };
     function parts(v) { return v.split(".").map(Number); }
     function newerFirst(a, b) {
@@ -65,6 +67,15 @@
       return 0;
     }
     function text(map, lang) { return (map && (map[lang] || map.en)) || ""; }
+    function dateOf(version, lang, options) {
+      var day = dates[version];
+      if (!day) return null;
+      var el = document.createElement("time");
+      el.dateTime = day;
+      options.timeZone = "UTC";
+      el.textContent = new Intl.DateTimeFormat(lang, options).format(new Date(day + "T00:00:00Z"));
+      return el;
+    }
     function patchList(own, lang) {
       var box = document.createElement("section");
       box.className = "patches";
@@ -73,8 +84,13 @@
       var ul = document.createElement("ul");
       own.forEach(function (x) {
         var li = document.createElement("li");
-        var v = document.createElement("strong");
-        v.textContent = x.version;
+        var v = document.createElement("div");
+        v.className = "patch";
+        var number = document.createElement("strong");
+        number.textContent = x.version;
+        v.append(number);
+        var date = dateOf(x.version, lang, { day: "numeric", month: "short" });
+        if (date) v.append(" ", date);
         var t = document.createElement("span");
         t.textContent = text(x.text, lang);
         li.append(v, " ", t);
@@ -97,16 +113,23 @@
         h.textContent = text(e.title, lang);
         var p = document.createElement("p");
         p.textContent = text(e.text, lang);
-        card.append(pill, h, p);
+        card.append(pill);
+        var date = dateOf(e.version + ".0", lang, { day: "numeric", month: "long", year: "numeric" });
+        if (date) card.append(" ", date);
+        card.append(h, p);
         var own = patches.filter(function (x) { return x.version.indexOf(e.version + ".") === 0; });
         if (own.length) card.append(patchList(own, lang));
         list.append(card);
       });
     }
-    // Without the patches, the page still shows the versions.
+    // Without the patches or the dates, the page still shows the versions.
     fetch("patches.json")
       .then(function (r) { return r.json(); })
       .then(function (data) { patches = data.slice().sort(newerFirst); render(); })
+      .catch(function () {});
+    fetch("dates.json")
+      .then(function (r) { return r.json(); })
+      .then(function (data) { dates = data; render(); })
       .catch(function () {});
     fetch("whats-new.json")
       .then(function (r) { return r.json(); })
