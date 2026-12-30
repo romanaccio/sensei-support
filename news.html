@@ -48,10 +48,13 @@
   <div class="wrap">Sensei · <a href="mailto:hajimetech@outlook.com">hajimetech@outlook.com</a></div>
 </footer>
 <script>
-  // whats-new.json is the app's Sensei/whats_new.json as released (copied at each release tag).
+  // whats-new.json is the app's Sensei/whats_new.json as released (copied at each release tag): one card per minor version.
+  // patches.json is this site's own: one line per patch (1.13.9), shown in the card of its minor version (1.13).
   (function () {
     var list = document.getElementById("news");
     var entries = null;
+    var patches = [];
+    var PATCHES_TITLE = { fr: "Améliorations depuis", en: "Improvements since", es: "Mejoras desde entonces" };
     function parts(v) { return v.split(".").map(Number); }
     function newerFirst(a, b) {
       var x = parts(a.version), y = parts(b.version);
@@ -62,6 +65,24 @@
       return 0;
     }
     function text(map, lang) { return (map && (map[lang] || map.en)) || ""; }
+    function patchList(own, lang) {
+      var box = document.createElement("section");
+      box.className = "patches";
+      var h = document.createElement("h3");
+      h.textContent = text(PATCHES_TITLE, lang);
+      var ul = document.createElement("ul");
+      own.forEach(function (x) {
+        var li = document.createElement("li");
+        var v = document.createElement("strong");
+        v.textContent = x.version;
+        var t = document.createElement("span");
+        t.textContent = text(x.text, lang);
+        li.append(v, " ", t);
+        ul.append(li);
+      });
+      box.append(h, ul);
+      return box;
+    }
     function render() {
       if (!entries) return;
       var lang = window.senseiLang();
@@ -77,9 +98,16 @@
         var p = document.createElement("p");
         p.textContent = text(e.text, lang);
         card.append(pill, h, p);
+        var own = patches.filter(function (x) { return x.version.indexOf(e.version + ".") === 0; });
+        if (own.length) card.append(patchList(own, lang));
         list.append(card);
       });
     }
+    // Without the patches, the page still shows the versions.
+    fetch("patches.json")
+      .then(function (r) { return r.json(); })
+      .then(function (data) { patches = data.slice().sort(newerFirst); render(); })
+      .catch(function () {});
     fetch("whats-new.json")
       .then(function (r) { return r.json(); })
       .then(function (data) { entries = data.slice().sort(newerFirst); render(); })

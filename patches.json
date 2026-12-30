@@ -1,0 +1,74 @@
+[
+  {
+    "version": "1.13.1",
+    "text": {
+      "fr": "Un mot nouveau t'est d'abord présenté avec sa réponse, puis demandé plus tard dans la même séance.",
+      "en": "A new word is first shown with its answer, then asked later in the same session.",
+      "es": "Una palabra nueva se te presenta primero con su respuesta y se te pregunta más tarde en la misma sesión."
+    }
+  },
+  {
+    "version": "1.13.2",
+    "text": {
+      "fr": "Les emplois de la particule で expliqués plus en détail (lieu, moyen, étendue, cause), avec de nouvelles questions, et 22 mots de plus.",
+      "en": "The uses of the particle で explained in more detail (place, means, extent, cause), with new questions, and 22 more words.",
+      "es": "Los usos de la partícula で explicados con más detalle (lugar, medio, extensión, causa), con nuevas preguntas, y 22 palabras más."
+    }
+  },
+  {
+    "version": "1.13.3",
+    "text": {
+      "fr": "Dans le jeu Compter, tu choisis les compteurs à travailler, et le mot du jour affiche son emoji.",
+      "en": "In the Count game, you choose which counters to practice, and the word of the day shows its emoji.",
+      "es": "En el juego Contar, eliges los contadores que quieres practicar, y la palabra del día muestra su emoji."
+    }
+  },
+  {
+    "version": "1.13.4",
+    "text": {
+      "fr": "Une fois la réponse affichée, « Voir la fiche » ouvre la fiche du mot, en révision comme dans les quiz.",
+      "en": "Once the answer shows, a link opens the word's sheet, in reviews and in quizzes.",
+      "es": "Cuando aparece la respuesta, «Ver la ficha» abre la ficha de la palabra, en los repasos y en los quiz."
+    }
+  },
+  {
+    "version": "1.13.5",
+    "text": {
+      "fr": "64 nouveaux mots de vocabulaire.",
+      "en": "64 new vocabulary words.",
+      "es": "64 palabras nuevas de vocabulario."
+    }
+  },
+  {
+    "version": "1.13.6",
+    "text": {
+      "fr": "Un emoji propre à chaque nombre. Sur iPhone, les listes et favoris venus d'un autre appareil peuvent être révisés tout de suite.",
+      "en": "Each number has its own emoji. On iPhone, lists and favorites from another device can be reviewed right away.",
+      "es": "Cada número tiene su propio emoji. En iPhone, las listas y los favoritos de otro dispositivo se pueden repasar enseguida."
+    }
+  },
+  {
+    "version": "1.13.7",
+    "text": {
+      "fr": "Les kanji montrent les lectures utiles aux niveaux N5 et N4, la plus courante en premier, et beaucoup de mots ont un emoji plus juste.",
+      "en": "Kanji show the readings useful at the N5 and N4 levels, the most common first, and many words have a better emoji.",
+      "es": "Los kanji muestran las lecturas útiles en los niveles N5 y N4, la más común primero, y muchas palabras tienen un emoji más preciso."
+    }
+  },
+  {
+    "version": "1.13.8",
+    "text": {
+      "fr": "Le widget des cartes à réviser affiche ta série de jours. Sur Android, les widgets sont aussi en espagnol.",
+      "en": "The due cards widget shows your daily streak. On Android, the widgets are also in Spanish.",
+      "es": "El widget de tarjetas pendientes muestra tu racha de días. En Android, los widgets también están en español."
+    }
+  },
+  {
+    "version": "1.13.9",
+    "text": {
+      "fr": "Une page d'aide « Sensei hors de l'app » : widgets, recherche, rappel quotidien et, sur iPhone, Siri.",
+      "en": "A “Sensei outside the app” help page: widgets, search, the daily reminder and, on iPhone, Siri.",
+      "es": "Una página de ayuda «Sensei fuera de la app»: widgets, búsqueda, recordatorio diario y, en iPhone, Siri."
+    }
+  }
+]

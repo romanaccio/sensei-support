@@ -99,6 +99,11 @@ main { padding-bottom: 48px; }
 }
 .news h2 { margin-top: 8px; }
 .news p { color: var(--text-secondary); }
+.patches { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 12px; }
+.patches h3 { margin: 0 0 8px; font-size: 15px; }
+.patches ul { margin: 0; padding: 0; list-style: none; }
+.patches li { display: flex; gap: 12px; margin: 8px 0; font-size: 15px; line-height: 1.5; color: var(--text-secondary); }
+.patches strong { flex: none; min-width: 48px; color: var(--accent); font-weight: 600; }
 
 footer { color: var(--text-secondary); font-size: 14px; padding: 24px 0 40px; text-align: center; }
 
