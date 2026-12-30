@@ -117,5 +117,18 @@
       "en": "The Lists tab now shows your lists, favorites and programs directly. During a review, each grade button tells you when the card will come back: \"10 min\", \"3 d\", \"2 mo\". The Practice badge counts the cards of your daily session, as the home screen does. Two new grammar points: 〜そう to say something looks a certain way (おいしそう), and comparisons with どちらが and 一番. And everywhere, an easier-to-read app: better contrast, clearer cards in dark mode and a better-laid-out session.",
       "es": "La pestaña Listas ahora muestra directamente tus listas, tus favoritos y los programas. Durante un repaso, cada botón de calificación indica cuándo volverá la tarjeta: “10 min”, “3 d”, “2 m”. La insignia de Practicar cuenta las tarjetas de tu sesión del día, como la pantalla de inicio. Dos novedades de gramática: 〜そう para decir que algo parece de cierta manera (おいしそう), y las comparaciones con どちらが y 一番. Y en toda la app, más legibilidad: mejor contraste, tarjetas más claras en modo oscuro y una sesión mejor organizada."
     }
+  },
+  {
+    "version": "1.14",
+    "title": {
+      "fr": "Mets une carte en pause",
+      "en": "Pause a card",
+      "es": "Pausa una tarjeta"
+    },
+    "text": {
+      "fr": "Une carte arrive trop tôt ? Pendant une révision, mets-la en pause : elle disparaît de tes révisions pendant 30 jours, puis revient toute seule, avec ta progression intacte. Tu peux la reprendre plus tôt depuis sa fiche ou depuis Révisions. En grammaire, les choix des questions de forme verbale ont maintenant des furigana, et les mots à remettre en ordre ont tous la même taille.",
+      "en": "Is a card coming too soon? During a review, pause it: it leaves your reviews for 30 days, then comes back by itself with your progress intact. You can resume it earlier from its sheet or from Reviews. In grammar, the choices of the verb form questions now have furigana, and the words to put in order are all the same size.",
+      "es": "¿Una tarjeta llega demasiado pronto? Durante un repaso, ponla en pausa: sale de tus repasos durante 30 días y luego vuelve sola, con tu progreso intacto. Puedes reanudarla antes desde su ficha o desde Repasos. En gramática, las opciones de las preguntas de forma verbal ahora tienen furigana, y las palabras que hay que ordenar tienen todas el mismo tamaño."
+    }
   }
 ]
