@@ -130,5 +130,19 @@
       "en": "Is a card coming too soon? During a review, pause it: it leaves your reviews for 30 days, then comes back by itself with your progress intact. You can resume it earlier from its sheet or from Reviews. In grammar, the choices of the verb form questions now have furigana, and the words to put in order are all the same size.",
       "es": "¿Una tarjeta llega demasiado pronto? Durante un repaso, ponla en pausa: sale de tus repasos durante 30 días y luego vuelve sola, con tu progreso intacto. Puedes reanudarla antes desde su ficha o desde Repasos. En gramática, las opciones de las preguntas de forma verbal ahora tienen furigana, y las palabras que hay que ordenar tienen todas el mismo tamaño."
     }
+  },
+  {
+    "version": "1.15",
+    "title": {
+      "fr": "Ta série tient mieux",
+      "en": "A streak that lasts",
+      "es": "Una racha que dura más"
+    },
+    "text": {
+      "fr": "La flamme de ta série te dit maintenant où tu en es : en contour tant que la journée n'est pas validée, pleine dès qu'elle l'est. Une carte notée, une leçon de kana ou un quiz terminé suffit. Un jour manqué ? À partir de 7 jours de série, un jour de grâce la sauve si tu étudies le lendemain. Et si tu as activé le rappel quotidien, une alerte te prévient le soir quand ta série va s'arrêter dans la nuit. Côté quiz, les mots que tu oublies souvent en révision reviennent en priorité.",
+      "en": "Your streak's flame now shows where you stand: an outline until the day is done, full once it is. One graded card, a kana lesson or a finished quiz is enough. Missed a day? From a 7-day streak, a grace day saves it if you study the next day. And if the daily reminder is on, an alert tells you in the evening when your streak is about to end overnight. In quizzes, the words you often forget in reviews now come first.",
+      "es": "La llama de tu racha ahora te muestra cómo vas: solo el contorno hasta que completas el día, llena cuando ya está. Basta con calificar una tarjeta, hacer una lección de kana o terminar un quiz. ¿Perdiste un día? A partir de 7 días de racha, un día de gracia la salva si estudias al día siguiente. Y si activaste el recordatorio diario, una alerta te avisa por la noche cuando tu racha está por terminar. En los quizzes, las palabras que olvidas a menudo en los repasos ahora tienen prioridad."
+    },
+    "action": "reminder"
   }
 ]
